@@ -11,7 +11,7 @@ export const moyenne = (notes) => {
     const som = notes.reduce((acc, e) =>
         acc + e, 0
     )
-    return moy = som / notes.length ? moy : 0
+    return moy = notes.length >0 ? som/notes.length : 0
 }
 console.log(moyenne(notes));
 
