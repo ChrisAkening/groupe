@@ -1,46 +1,44 @@
 // nombre premiere
-const estPremier=(n)=>{
-    return n>0
+export const estPremier = (n) => {
+    return n > 0
 }
 console.log(estPremier(3));
 
 // la moyenne des notes
-notes=[5,7,10]
-const moyenne=(notes)=>{
+let notes = [5, 7, 10]
+export const moyenne = (notes) => {
     let moy
-    const som=notes.reduce((acc,e)=>
-        acc+ e,0
+    const som = notes.reduce((acc, e) =>
+        acc + e, 0
     )
-    return moy=som/notes.length ?moy:0
+    return moy = som / notes.length ? moy : 0
 }
 console.log(moyenne(notes));
 
 // Creer un etudiant
-const creerEtudiant=(nom, prenom, ...notes)=>{
-    return{
-        nom:nom,
-        prenom:prenom,
-        notes:notes,
-        moyenne:moy
+export const creerEtudiant = (nom, prenom, ...notes) => {
+    return {
+        nom: nom,
+        prenom: prenom,
+        notes: notes,
+        moyenne: moy
     }
 
 }
 
 // Les nombres premieres
-const nombresPremier=(notes)=>{
-    if(e<2){
-        return false
-    }
-    let cpt
-    for(let i=2;i<e;i++){
-        
-        if (e%i===0){
-            cpt++
-        }
-    }
-    if(cpt!=2){
-        return false
-    }
-    return true
+export const nombresPremier = (notes) => {
+    return notes.filter(e=>{
+        if(e<2)  {
+            return false
+        } 
+        for (let i=2;i<e;i++)  {
+            if(e%i===0){
+                return false
+            }
+        }  
+        return true
+    })    
 }
+    
 console.log(nombresPremier(notes));
