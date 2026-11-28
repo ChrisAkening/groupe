@@ -21,7 +21,7 @@ export const creerEtudiant = (nom, prenom, ...notes) => {
         nom: nom,
         prenom: prenom,
         notes: notes,
-        moyenne: moy
+        moyenne: moyenne
     }
 
 }
